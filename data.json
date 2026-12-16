@@ -1,0 +1,179 @@
+{
+ "v": 1,
+ "site": {
+  "whatsapp": "593999810070",
+  "telefono": "0999810070",
+  "email": "Elche_lito@hotmail.com",
+  "direccion": "San Marcos, Quito, Ecuador",
+  "director": "Marcelino Báez",
+  "firmanteCargo": "Director del Taller de Artes Escénicas Eclipse Solar",
+  "urlPublica": "",
+  "deuna": {
+   "titular": "",
+   "cuenta": "",
+   "nota": "Escribe tu código de reserva en el detalle del pago.",
+   "qr": ""
+  }
+ },
+ "textos": {
+  "quienes": "El Taller de Artes Escénicas Eclipse Solar nació el 14 de julio de 1983 en la «carita de Dios», la ciudad de Quito, con una convicción clara: fortalecer el arte popular en los espacios abiertos. Su identidad se inspira en la imaginación, la picardía y la idoneidad de los auténticos chullas quiteños, y da relevancia a los acontecimientos de la vida cotidiana con esa chispa y esa sal que distinguen a nuestra ciudad.",
+  "mision": "Fortalecer el arte popular en los espacios abiertos. Llevamos a calles, plazas y escenarios un teatro, una danza y una animación que retratan la vida cotidiana con humor, y dejan una reflexión a través de la risa.",
+  "vision": "Ser la referencia del teatro popular y la animación artística de Quito y del país, y seguir formando artistas para que el arte de la calle siga vivo y llegue a más públicos.",
+  "haciaDonde": "Seguir creando obras de contenido social, abrir más cursos y talleres, y llevar el arte popular quiteño a nuevos escenarios dentro y fuera del Ecuador, como ya lo hicimos en Perú y Estados Unidos.",
+  "valores": [
+   "Picardía e identidad quiteña",
+   "Arte popular en espacios abiertos",
+   "Humor con contenido social",
+   "Formación de artistas",
+   "Calidad, experiencia y creatividad"
+  ]
+ },
+ "eventos": [
+  {
+   "id": "ejemplo1",
+   "tipo": "Función",
+   "titulo": "Función de ejemplo (borrador)",
+   "fecha": "2027-01-23",
+   "hora": "18:00",
+   "lugar": "Lugar por definir, Quito",
+   "descripcion": "Este evento es un ejemplo y no se ve en el sitio público. Edítalo con tus datos reales y cambia su estado a «publicado», o elimínalo.",
+   "precio": 3,
+   "precioNinos": 2,
+   "cupos": 100,
+   "estado": "borrador"
+  }
+ ],
+ "cursos": [
+  {
+   "id": "c1",
+   "nombre": "Maquillaje artístico",
+   "desc": "Técnicas de maquillaje y caracterización para la escena, la comparsa y la animación.",
+   "duracion": "",
+   "modalidad": "",
+   "inicio": "",
+   "precio": "",
+   "cupos": "",
+   "estado": "publicado"
+  },
+  {
+   "id": "c2",
+   "nombre": "Construcción de máscaras",
+   "desc": "Diseña y construye tus propias máscaras para el teatro, el desfile y la fiesta popular.",
+   "duracion": "",
+   "modalidad": "",
+   "inicio": "",
+   "precio": "",
+   "cupos": "",
+   "estado": "publicado"
+  },
+  {
+   "id": "c3",
+   "nombre": "Zancos",
+   "desc": "Aprende a caminar, bailar y actuar sobre zancos con la escuela de Los Pregoneros de Quito, el primer taller de zanqueros de la ciudad.",
+   "duracion": "",
+   "modalidad": "",
+   "inicio": "",
+   "precio": "",
+   "cupos": "",
+   "estado": "publicado"
+  },
+  {
+   "id": "c4",
+   "nombre": "Arteterapia",
+   "desc": "El arte como camino de expresión, encuentro y bienestar.",
+   "duracion": "",
+   "modalidad": "",
+   "inicio": "",
+   "precio": "",
+   "cupos": "",
+   "estado": "publicado"
+  },
+  {
+   "id": "c5",
+   "nombre": "Expresión corporal",
+   "desc": "Ejercicios de cuerpo, voz y presencia para ganar seguridad y soltura al expresarte.",
+   "duracion": "",
+   "modalidad": "",
+   "inicio": "",
+   "precio": "",
+   "cupos": "",
+   "estado": "publicado"
+  },
+  {
+   "id": "c6",
+   "nombre": "Danzaterapia",
+   "desc": "Movimiento y danza para soltar tensiones, conectar con el cuerpo y compartir en grupo.",
+   "duracion": "",
+   "modalidad": "",
+   "inicio": "",
+   "precio": "",
+   "cupos": "",
+   "estado": "publicado"
+  },
+  {
+   "id": "c7",
+   "nombre": "Bailoterapia",
+   "desc": "Clases de baile recreativo, en grupo y para todas las edades.",
+   "duracion": "",
+   "modalidad": "",
+   "inicio": "",
+   "precio": "",
+   "cupos": "",
+   "estado": "publicado"
+  },
+  {
+   "id": "c8",
+   "nombre": "Clownterapia",
+   "desc": "El clown y el humor como herramientas de juego, encuentro y bienestar.",
+   "duracion": "",
+   "modalidad": "",
+   "inicio": "",
+   "precio": "",
+   "cupos": "",
+   "estado": "publicado"
+  },
+  {
+   "id": "c9",
+   "nombre": "Animación y recreación",
+   "desc": "Herramientas de animación, juegos y dinámicas para conducir eventos infantiles, sociales y empresariales.",
+   "duracion": "",
+   "modalidad": "",
+   "inicio": "",
+   "precio": "",
+   "cupos": "",
+   "estado": "publicado"
+  }
+ ],
+ "certificados": [],
+ "entradas": [],
+ "videos": [
+  {
+   "titulo": "Video 1",
+   "url": "https://www.youtube.com/watch?v=V19_aVMWfr8"
+  },
+  {
+   "titulo": "Video 2",
+   "url": "https://www.youtube.com/watch?v=Jnw0hO4UrnA"
+  },
+  {
+   "titulo": "Video 3",
+   "url": "https://www.youtube.com/watch?v=x_LkVzOBi5E"
+  },
+  {
+   "titulo": "Video 4",
+   "url": "https://www.youtube.com/watch?v=WdY9iAhObjQ"
+  },
+  {
+   "titulo": "Video 5",
+   "url": "https://www.youtube.com/watch?v=kBZNNGTzZfc"
+  },
+  {
+   "titulo": "Video 6",
+   "url": "https://www.youtube.com/watch?v=wrJ_6cj3kCU"
+  },
+  {
+   "titulo": "Video 7",
+   "url": "https://www.youtube.com/watch?v=VqLknL8GoSs"
+  }
+ ]
+}
