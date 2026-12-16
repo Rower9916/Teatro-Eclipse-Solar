@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://TUUSUARIO.github.io/eclipse-solar/sitemap.xml
+Sitemap: https://rower9916.github.io/Teatro-Eclipse-Solar/sitemap.xml
